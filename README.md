@@ -1,0 +1,1 @@
+# ichigo-invest.github.io
